@@ -1,5 +1,5 @@
 ## Merhaba 👋
-
+Şunu fark ettim 
 <!--
 **omerfarukkural/omerfarukkural**, `README.md` (bu dosya) GitHub profilinde göründüğü için ✨ _özel_ ✨ bir depodur.
 
